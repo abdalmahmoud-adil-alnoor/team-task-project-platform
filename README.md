@@ -17,3 +17,7 @@ This repository contains the Team Task Project Platform project package (`team-t
 ## Credit
 
 Created by **Abdalmahmoud** ([@abdalmahmoud-adil-alnoor](https://github.com/abdalmahmoud-adil-alnoor)).
+
+## Portfolio
+
+Project page: [Team Task and Project Management Platform by Abdalmahmoud Adil Alnoor Suliman](https://abdalmahmoud-adil.pages.dev/en/projects/team-task-project-platform/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/team-task-project-platform/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)
