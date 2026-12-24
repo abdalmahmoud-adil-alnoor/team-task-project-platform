@@ -1,0 +1,7 @@
+# Created by Abdalmahmoud Adil Alnoor Suliman
+__pycache__/
+*.pyc
+data/*.db
+data/*.db-wal
+data/*.db-shm
+.DS_Store

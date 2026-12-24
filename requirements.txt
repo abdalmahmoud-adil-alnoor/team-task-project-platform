@@ -1,0 +1,3 @@
+# Team Task and Project Management Platform
+# Created by Abdalmahmoud Adil Alnoor Suliman
+# No external dependencies. Python 3.10+ standard library only.
